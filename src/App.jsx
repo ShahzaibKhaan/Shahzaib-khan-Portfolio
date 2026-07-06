@@ -1,25 +1,29 @@
-import React from 'react';
-import "./App.css";
-
-// Components import karna
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
-// Agar aapne aur sections banaye hain jaise footer, services, etc.
-import Footer from './components/footer';
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Services from "./components/services";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Education from "./components/Education";
+import Testimonials from "./components/testimonials";
+import Stats from "./components/stats";
+import Contact from "./components/Contact";
+import Footer from "./components/footer";
+import profileImage from "../assest/img/picofme (3).webp";
 
 function App() {
   return (
-    <div className="App">
-      <Hero />
+    <>
+      <Hero imageSrc={profileImage} />
       <About />
+      <Services />
       <Skills />
       <Projects />
+      <Education />
+      <Testimonials />
+      <Stats />
       <Contact />
       <Footer />
-    </div>
+    </>
   );
 }
 

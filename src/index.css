@@ -8,6 +8,8 @@ body {
   background: #12001f;
   color: white;
   font-family: Inter, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
 }
 
 .gradient {
@@ -21,4 +23,8 @@ body {
 
 .section {
   @apply max-w-7xl mx-auto px-6 lg:px-12;
+}
+
+a {
+  text-decoration: none;
 }
