@@ -8,7 +8,7 @@ import Testimonials from "./components/testimonials";
 import Stats from "./components/stats";
 import Contact from "./components/Contact";
 import Footer from "./components/footer";
-import profileImage from "../assest/img/picofme (3).webp";
+import profileImage from "../assest/img/profile-img.jpg";
 
 function App() {
   return (

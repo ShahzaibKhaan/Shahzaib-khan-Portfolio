@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import "./Hero.css";
+import { FaFacebookF, FaLinkedinIn } from "react-icons/fa6";
+import { SiGithub, SiInstagram } from "react-icons/si";
 
 const scrollItems = [
   "Frontend Developer",
@@ -68,6 +70,54 @@ export default function Hero({ imageSrc }) {
             Hello - I am Shahzaib Khan
           </div>
 
+          <h1 className="hero-title">
+            Web
+            <br />
+            <span className="line2">Developer</span>
+          </h1>
+
+          <p className="hero-intro">
+            I build clean and scalable interfaces with a focus on usability, performance, and maintainable code.
+
+          </p>
+<div className="social-row">
+            <a href="https://github.com/ShahzaibKhaan" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <SiGithub />
+            </a>
+            <a href="https://www.linkedin.com/in/shahzaib-khan-16b8a227a/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <FaLinkedinIn />
+            </a>
+            <a href="https://www.facebook.com/ShahzebKhanZaada" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <FaFacebookF />
+            </a>
+            <a href="https://www.instagram.com/shahzebkhanzaada/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <SiInstagram />
+            </a>
+          </div>
+          
+        </div>
+
+        <div className="hero-center">
+          <div className="person-wrap">
+            <div className="person-stage">
+              {imageSrc ? (
+                <img className="person-image" src={imageSrc} alt="Portrait of Shahzaib Khan" />
+              ) : (
+                <svg className="person-placeholder-svg" viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
+                  <ellipse cx="100" cy="90" rx="55" ry="65" fill="rgba(255,255,255,0.2)" />
+                  <path d="M20 400 Q20 240 100 210 Q180 240 180 400 Z" fill="rgba(255,255,255,0.12)" />
+                </svg>
+              )}
+            </div>
+            <div className="like-badge">
+              OPEN TO <span>FREELANCE WORK</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="hero-right">
+          <p className="desc-text">
+                      </p>
           <a href="#contact" className="touch-btn" aria-label="Jump to contact section">
             <span className="touch-arrow">↗</span>
             <svg className="spin-svg" viewBox="0 0 100 100" aria-hidden="true">
@@ -81,57 +131,8 @@ export default function Hero({ imageSrc }) {
               </text>
             </svg>
           </a>
+          
         </div>
-
-        <div className="hero-center">
-          <div className="person-wrap">
-            {imageSrc ? (
-              <img className="person-image" src={imageSrc} alt="Portrait of Shahzaib Khan" />
-            ) : (
-              <svg className="person-placeholder-svg" viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
-                <ellipse cx="100" cy="90" rx="55" ry="65" fill="rgba(255,255,255,0.2)" />
-                <path d="M20 400 Q20 240 100 210 Q180 240 180 400 Z" fill="rgba(255,255,255,0.12)" />
-              </svg>
-            )}
-            <div className="like-badge">
-              OPEN TO <span>FREELANCE WORK</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="hero-right">
-          <p className="desc-text">
-            I build clean and scalable interfaces with a focus on usability, performance, and maintainable code.
-          </p>
-          <div className="rating-block">
-            <div className="rating-num">4.9</div>
-            <div className="stars">
-              {[...Array(5)].map((_, i) => (
-                <div key={i} className="star" />
-              ))}
-            </div>
-            <div className="rating-sub">Client Satisfaction</div>
-          </div>
-          <div className="social-row">
-            <a href="https://github.com" target="_blank" rel="noreferrer">
-              GitHub
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer">
-              LinkedIn
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer">
-              Instagram
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div className="big-title-row">
-        <h1 className="big-title">
-          Web
-          <br />
-          <span className="line2">Developer</span>
-        </h1>
       </div>
 
       <div className="bottom-bar" aria-hidden="true">
